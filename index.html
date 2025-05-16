@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Me!</title>
+  <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Pet Me!</div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#category">CATEGORY</a></li>
+        <li><a href="#adopt">ADOPT</a></li>
+        <li><a href="#testimony">TESTIMONY</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Find Your Forever Friend</h1>
+        <p>Let joy and love into your life with a furry companion!</p>
+        <a href="#adopt" class="hero-button">Meet Them Now 🐾</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/image/girl-with-cat.jpg" alt="Girl with cat">
+      </div>
+    </section>
+  </header>
+  <main>
+    <div id="content">
+      <article id="category" class="card">
+        <h1>CATEGORY</h1>
+        <div class="category-list">
+          <div class="category-item">
+            <img src="assets/image/cat.jpg" alt="Cats">
+            <h2>Cats</h2>
+            <p>Fluffy divas who rule the house — and your heart.</p>
+          </div>
+          <div class="category-item">
+            <img src="assets/image/hamster.jpg" alt="Hamsters">
+            <h2>Hamsters</h2>
+            <p>Pretty little pals that fit perfectly in small spaces!</p>
+          </div>
+          <div class="category-item">
+            <img src="assets/image/rabbit.jpg" alt="Rabbits">
+            <h2>Rabbits</h2>
+            <p>Quiet charmers with big ears and even bigger hearts.</p>
+          </div>
+        </div>
+      </article>
+      <article id="adopt" class="card">
+        <h1>ADOPT A PET</h1>
+        <form class="adopt-form">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone">
+          <label for="pet">Which pet would you like to adopt?</label>
+          <select id="pet" name="pet" required>
+            <option value="">-- Select a Pet --</option>
+            <option value="cat">Cat</option>
+            <option value="hamster">Hamster</option>
+            <option value="rabbit">Rabbit</option>
+          </select>
+          <label for="message">Why do you want to adopt?</label>
+          <textarea id="message" name="message" rows="3" required></textarea>
+          <button type="submit">Submit Application</button>
+          <div id="messageBar" class="message-bar hidden">
+            Thank you for choosing to adopt – we’ll get back to you soon!
+          </div>
+        </form>
+      </article>
+      <article id="testimony" class="card">
+        <h1>ADOPTED AND ADORED</h1>
+        <div class="testimony-list">
+          <div class="testimony-item">
+            <p>"Adopting Mochi the cat was the best decision ever! She's so cuddly and playful."</p>
+            <h4>Anna, Jakarta</h4>
+          </div>
+          <div class="testimony-item">
+            <p>"My kids love Bobo the rabbit. Thank you for helping us find our new family member!"</p>
+            <h4>Milli, Bandung</h4>
+          </div>
+          <div class="testimony-item">
+            <p>"Tiny the hamster brings joy to our home every day. Adoption was easy and smooth."</p>
+            <h4>Alvin, Surabaya</h4>
+          </div>
+        </div>
+      </article>
+    </div>
+    <aside>
+      <article class="pow card">
+        <h2>Pet of the Week</h2>
+        <img src="assets/image/pet-of-the-week.jpg" alt="Lucy the Cat" class="pet-week-image">
+        <h3>Lucy the Cat</h3>
+        <p>
+          Lucy is a 3-year-old domestic short-haired cat with a calm and affectionate personality.
+          She enjoys sunbathing by the window, snuggling during rainy days, and playtime with her favorite feather toy.
+        </p>
+        <a href="#adopt" class="adopt-button">Adopt Me</a>
+      </article>
+    </aside>
+  </main>
+  <footer>
+    <p>Pet Me! &#169; 2025, Audie Namira Aldiva</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
